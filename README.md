@@ -26,3 +26,5 @@ NGINX → Flask API → PostgreSQL
 
 ```bash
 docker compose up -d --build
+
+# Testar automação
